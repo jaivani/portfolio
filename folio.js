@@ -1,4 +1,4 @@
-// Typing Animation
+\// Typing Animation
 const text = ["Frontend Developer", "Python Developer", "Django Developer"];
 let i = 0;
 let j = 0;
